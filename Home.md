@@ -8,6 +8,8 @@ Since Maui is still not very stable and quite new most of our controls might be 
 
 Ok, Let's Go!!
 
+### NOTE: For now all the pickers only have the Image Viewport API and hence the Entry documentation covers that and for now they don't have their separate documentation.
+
 
 ## Installation
 
