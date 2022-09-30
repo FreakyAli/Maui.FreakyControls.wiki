@@ -1,4 +1,4 @@
-Introduction
+## Introduction
 
 Welcome to the Wiki of Freaky Controls for Maui.
 
