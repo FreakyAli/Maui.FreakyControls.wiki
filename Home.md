@@ -14,7 +14,7 @@ Add the [NuGet](https://www.nuget.org/packages/FreakyControls) package or
 
 Run the following command to add NuGet to your .Net MAUI app:
 
-      Install-Package FreakyControls -Version 0.1.0
+      Install-Package FreakyControls -Version xx.xx.xx
 
 Adding FreakyControlsHandlers to your MAUI app:
 
