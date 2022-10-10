@@ -1,1 +1,2 @@
-A signatureView inspired by 
+A signature view inspired by https://github.com/xamarin/SignaturePad
+
