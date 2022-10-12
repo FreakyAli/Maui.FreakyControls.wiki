@@ -1,9 +1,11 @@
 Inspired by https://github.com/xamarin/SignaturePad
 
-our SignatureViews make capturing, saving, exporting, and displaying signatures extremely simple on .net Maui.
+Our SignatureViews make capturing, saving, exporting, and displaying signatures extremely simple on .net Maui.
 
 ## FreakySignatureCanvasView:
-FreakySignatureCanvasView is a View that you can use to create a Canvas which can be used to capture signatures. It's more of a canvas rather than a control, if you want to create your own control that handles signatures then this is the one you want to use.
+`FreakySignatureCanvasView` is a `View` that you can use to create a Canvas which can be used to capture signatures. It's more of just a canvas rather than a full-fledged control, if you want to create your own control that handles signatures then this is the one you want to use.
+
+An example of its usage is our `FreakySignaturePadView` which can be found [here](https://github.com/FreakyAli/Maui.FreakyControls/tree/develop/MAUI.FreakyControls/MAUI.FreakyControls/Shared/FreakySignatureView) but if you want to use the default version that we have you can find its documentation in the next section. 
 
 **Properties:**
 
@@ -23,7 +25,7 @@ FreakySignatureCanvasView is a View that you can use to create a Canvas which ca
 
 **Methods:**
 
-- _**GetImageStreamAsync:**_ Gets the Image of your Current SignatureView as a Stream, There are multiple overrides of this method that can be found, The only mandatory field that you need to provide is `SignatureImageFormat` the options are Png or Jpeg. Other arguments of this method are as follows:
+- _**GetImageStreamAsync:**_ Gets the Image of your Current SignatureView as a Stream, There are multiple overrides of this method that can be found, The only mandatory field that you need to provide is `SignatureImageFormat` the options are Png or Jpeg. Other arguments for this method are as follows:
     1. shouldCrop: If the extra parts of the SignatureView get cropped out of the image, default if true.
     2. keepAspectRatio: Maintain the AspectRatio as shown on the Screen, default is true.
     3. size: Specifies the Size of the Image that will be sized accordingly.
@@ -54,4 +56,39 @@ FreakySignatureCanvasView is a View that you can use to create a Canvas which ca
 - _**StrokesRequested:**_ An event which is triggered when you request the Strokes of your SignatureView. 
 
 - _**StrokesSpecified:**_ An event which is triggered when you specify the Strokes of your SignatureView.
+
+## FreakySignaturePadView:
+`FreakySignaturePadView` is a full-fledged signature control based on `FreakySignatureCanvasView` that you can use to capture signatures.
+All the properties and methods of FreakySignatureCanvasView are also present here (events are not included), there are some additional APIs as mentioned below. 
+
+**Properties:**
+
+- _**CaptionText:**_ Of type string, Gets or sets the text for the caption displayed under the signature Underline.
+
+- _**CaptionFontSize:**_ Of type double, Gets or sets the font size of the caption.
+
+- _**CaptionTextColor:**_ Of type Color, Gets or sets the color of the caption text.
+
+- _**CaptionFontFamily:**_ Of type string, Gets or sets the font family for the caption text.
+
+- **_SignatureUnderlineColor:_** Of type Color, Gets or sets the color of the signature line.
+
+- **SignatureUnderlineWidth:** Of type double, Gets or sets the width of the signature line.
+
+- **ClearImageColor:** Of type Color, Gets or sets the color of the image that clears the pad when clicked.
+
+- **ClearImageAssembly:** Of type Assembly, specifies the Assembly for your ResourceId.
+
+- **ClearResourceId:** Of type string, specifies the source of the SVG image.
+
+- _**ClearImageBase64:**_ Of type string, specifies the Base64 source of the SVG image.
+
+- _**BackgroundImage:**_ Of type ImageSource, Gets or sets the background image for your signature pad.
+
+- _**BackgroundImageAspect:**_ Of type Aspect, Gets or sets the aspect for the background image.
+
+- _**BackgroundImageOpacity:**_ Of type double, Gets or sets the transparency of the background image.
+
+
+
 
