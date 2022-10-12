@@ -1,24 +1,25 @@
-A signature view inspired by https://github.com/xamarin/SignaturePad
+Inspired by https://github.com/xamarin/SignaturePad
 
-SignatureView makes capturing, saving, exporting, and displaying signatures extremely simple on .net Maui.
+our SignatureViews make capturing, saving, exporting, and displaying signatures extremely simple on .net Maui.
 
 ## FreakySignatureCanvasView:
+FreakySignatureCanvasView is a View that you can use to create a Canvas which can be used to capture signatures. It's more of a canvas rather than a control, if you want to create your own control that handles signatures then this is the one you want to use.
 
 **Properties:**
 
-- _**IsBlank:**_ Of type bool, gets if the Signature View is blank.
+- _**IsBlank:**_ Of type `bool`, gets if the Signature View is blank.
 
-- _**StrokeWidth:**_ Of type float, gets and sets the Width of the Signature Strokes.
+- _**StrokeWidth:**_ Of type `float`, gets and sets the Width of the Signature Strokes.
 
-- _**StrokeColor:**_ Of type Color, gets and sets the Color of the Signature Strokes.
+- _**StrokeColor:**_ Of type `Color`, gets and sets the Color of the Signature Strokes.
 
-- _**Points:**_ Of type IEnumerable<Maui.Graphics.Point>, gets and sets the Points of your Signature Strokes.
+- _**Points:**_ Of type `IEnumerable<Maui.Graphics.Point>`, gets and sets the Points of your Signature Strokes.
 
-- _**Strokes:**_ Of type IEnumerable<IEnumerable<Maui.Graphics.Point>>, gets and sets the Strokes drawn on your SignatureView.
+- _**Strokes:**_ Of type `IEnumerable<IEnumerable<Maui.Graphics.Point>>`, gets and sets the Strokes drawn on your SignatureView.
 
-- _**ClearedCommand:**_ Of type ICommand, defines the command that will be invoked when you Invoke the Clear method to clear the SignatureView.
+- _**ClearedCommand:**_ Of type `ICommand`, defines the command that will be invoked when you Invoke the Clear method to clear the SignatureView.
 
-- _**StrokeCompletedCommand:**_ Of type ICommand, defines the command that will be invoked when a Stroke is completed on your SignatureView. 
+- _**StrokeCompletedCommand:**_ Of type `ICommand`, defines the command that will be invoked when a Stroke is completed on your SignatureView. 
 
 **Methods:**
 
@@ -36,21 +37,21 @@ SignatureView makes capturing, saving, exporting, and displaying signatures extr
 
 **Events:**
 
-- Cleared: An event which is triggered when your call to Clear() has now cleared your SignatureView.
+- _**Cleared:**_ An event which is triggered when your call to Clear() has now cleared your SignatureView.
 
-- ClearRequested: An event which is triggered when you call Clear() on your SignatureView.
+- _**ClearRequested:**_ An event which is triggered when you call Clear() on your SignatureView.
 
-- StrokeCompleted: An event which is triggered when a stroke is completed on your SignatureView.
+- **_StrokeCompleted:_** An event which is triggered when a stroke is completed on your SignatureView.
 
-- ImageStreamRequested: An event which is triggered when you request an Image through GetImageStreamAsync.
+- _**ImageStreamRequested:**_ An event which is triggered when you request an Image through GetImageStreamAsync.
 
-- IsBlankRequested: An event which is triggered when you request to check the IsBlank property.
+- _**IsBlankRequested:**_ An event which is triggered when you request to check the IsBlank property.
 
-- PointsRequested: An event which is triggered when you request the Points of your SignatureView.
+- _**PointsRequested:**_ An event which is triggered when you request the Points of your SignatureView.
 
-- PointsSpecified: An event which is triggered when you specify the Points of your SignatureView.
+- _**PointsSpecified:**_ An event which is triggered when you specify the Points of your SignatureView.
 
-- StrokesRequested: An event which is triggered when you request the Strokes of your SignatureView. 
+- _**StrokesRequested:**_ An event which is triggered when you request the Strokes of your SignatureView. 
 
-- StrokesSpecified: An event which is triggered when you specify the Strokes of your SignatureView.
+- _**StrokesSpecified:**_ An event which is triggered when you specify the Strokes of your SignatureView.
 
