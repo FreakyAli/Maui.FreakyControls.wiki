@@ -79,7 +79,7 @@ All the properties and methods of FreakySignatureCanvasView are also present her
 
 - **ClearImageAssembly:** Of type Assembly, specifies the Assembly for your ResourceId.
 
-- **ClearResourceId:** Of type string, specifies the source of the SVG image.
+- **ClearResourceId:** Of type string, specifies the source of the SVG image. A default clear button exists if you keep this field empty.
 
 - _**ClearImageBase64:**_ Of type string, specifies the Base64 source of the SVG image.
 
