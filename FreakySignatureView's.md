@@ -2,7 +2,7 @@ Inspired by https://github.com/xamarin/SignaturePad
 
 Our SignatureViews make capturing, saving, exporting, and displaying signatures extremely simple on .net Maui.
 
-## FreakySignatureCanvasView:
+## FreakySignatureCanvasView
 `FreakySignatureCanvasView` is a `View` that you can use to create a Canvas which can be used to capture signatures. It's more of just a canvas rather than a full-fledged control, if you want to create your own control that handles signatures then this is the one you want to use.
 
 An example of its usage is our `FreakySignaturePadView` which can be found [here](https://github.com/FreakyAli/Maui.FreakyControls/tree/develop/MAUI.FreakyControls/MAUI.FreakyControls/Shared/FreakySignatureView) but if you want to use the default version that we have you can find its documentation in the next section. 
@@ -57,7 +57,7 @@ An example of its usage is our `FreakySignaturePadView` which can be found [here
 
 - _**StrokesSpecified:**_ An event which is triggered when you specify the Strokes of your SignatureView.
 
-## FreakySignaturePadView:
+## FreakySignaturePadView
 `FreakySignaturePadView` is a full-fledged signature control based on `FreakySignatureCanvasView` that you can use to capture signatures.
 All the properties and methods of FreakySignatureCanvasView are also present here (events are not included), there are some additional APIs as mentioned below. 
 
