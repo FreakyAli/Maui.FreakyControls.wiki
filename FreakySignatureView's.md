@@ -23,7 +23,7 @@ FreakySignatureCanvasView is a View that you can use to create a Canvas which ca
 
 **Methods:**
 
-- _**GetImageStreamAsync:**_ Gets the Image of your Current SignatureView as a Stream, There are multiple overrides of this method that can be found, The only mandatory field that you need to provide is `SignatureImageFormat` the options are Png or Jpeg. Other options are as follows:
+- _**GetImageStreamAsync:**_ Gets the Image of your Current SignatureView as a Stream, There are multiple overrides of this method that can be found, The only mandatory field that you need to provide is `SignatureImageFormat` the options are Png or Jpeg. Other arguments of this method are as follows:
     1. shouldCrop: If the extra parts of the SignatureView get cropped out of the image, default if true.
     2. keepAspectRatio: Maintain the AspectRatio as shown on the Screen, default is true.
     3. size: Specifies the Size of the Image that will be sized accordingly.
