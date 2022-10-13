@@ -5,8 +5,7 @@ Our SignatureViews make capturing, saving, exporting, and displaying signatures 
 ## FreakySignatureCanvasView
 `FreakySignatureCanvasView` is a `View` that you can use to create a Canvas which can be used to capture signatures. It's more of just a canvas rather than a full-fledged control, if you want to create your own control that handles signatures then this is the one you want to use.
 
-An example of its usage is our `FreakySignaturePadView` which can be found [here](https://github.com/FreakyAli/Maui.FreakyControls/tree/develop/MAUI.FreakyControls/MAUI.FreakyControls/Shared/FreakySignatureView) but if you want to use the default version that we have you can find its documentation in the next section. 
-
+An example of its usage is our `FreakySignaturePadView` which can be found [here](https://github.com/FreakyAli/Maui.FreakyControls/tree/develop/MAUI.FreakyControls/MAUI.FreakyControls/Shared/FreakySignatureView) but if you want to use the default version it has its section of [documentation](https://github.com/FreakyAli/Maui.FreakyControls/wiki/FreakySignatureView's#freakysignaturepadview)
 **Properties:**
 
 - _**IsBlank:**_ Of type `bool`, gets if the Signature View is blank.
