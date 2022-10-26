@@ -63,31 +63,31 @@ All the properties and methods of FreakySignatureCanvasView are also present her
 
 **Properties:**
 
-- _**CaptionText:**_ Of type string, Gets or sets the text for the caption displayed under the signature Underline.
+- _**CaptionText:**_ Of type `string`, Gets or sets the text for the caption displayed under the signature Underline.
 
-- _**CaptionFontSize:**_ Of type double, Gets or sets the font size of the caption.
+- _**CaptionFontSize:**_ Of type `double`, Gets or sets the font size of the caption.
 
-- _**CaptionTextColor:**_ Of type Color, Gets or sets the color of the caption text.
+- _**CaptionTextColor:**_ Of type `Color`, Gets or sets the color of the caption text.
 
-- _**CaptionFontFamily:**_ Of type string, Gets or sets the font family for the caption text.
+- _**CaptionFontFamily:**_ Of type `string`, Gets or sets the font family for the caption text.
 
-- **_SignatureUnderlineColor:_** Of type Color, Gets or sets the color of the signature line.
+- **_SignatureUnderlineColor:_** Of type `Color`, Gets or sets the color of the signature line.
 
-- **SignatureUnderlineWidth:** Of type double, Gets or sets the width of the signature line.
+- **SignatureUnderlineWidth:** Of type `double`, Gets or sets the width of the signature line.
 
-- **ClearImageColor:** Of type Color, Gets or sets the color of the image that clears the pad when clicked.
+- **ClearImageColor:** Of type `Color`, Gets or sets the `Color` of the image that clears the pad when clicked.
 
-- **ClearImageAssembly:** Of type Assembly, specifies the Assembly for your ResourceId.
+- **ClearImageAssembly:** Of type `Assembly`, specifies the `Assembly` for your ResourceId.
 
-- **ClearResourceId:** Of type string, specifies the source of the SVG image. A default clear button exists if you keep this field empty.
+- **ClearResourceId:** Of type `string`, specifies the source of the SVG image. A default clear button exists if you keep this field empty.
 
-- _**ClearImageBase64:**_ Of type string, specifies the Base64 source of the SVG image.
+- _**ClearImageBase64:**_ Of type `string`, specifies the Base64 source of the SVG image.
 
-- _**BackgroundImage:**_ Of type ImageSource, Gets or sets the background image for your signature pad.
+- _**BackgroundImage:**_ Of type `ImageSource`, Gets or sets the background image for your signature pad.
 
-- _**BackgroundImageAspect:**_ Of type Aspect, Gets or sets the aspect for the background image.
+- _**BackgroundImageAspect:**_ Of type `Aspect`, Gets or sets the aspect for the background image.
 
-- _**BackgroundImageOpacity:**_ Of type double, Gets or sets the transparency of the background image.
+- _**BackgroundImageOpacity:**_ Of type `double`, Gets or sets the transparency of the background image.
 
 
 
