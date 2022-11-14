@@ -26,8 +26,8 @@ An example of its usage is our `FreakySignaturePadView` which can be found [here
 **Methods:**
 
 - _**GetImageStreamAsync:**_ Gets the Image of your Current SignatureView as a Stream, There are multiple overrides of this method that can be found, The only mandatory field that you need to provide is `SignatureImageFormat` the options are Png or Jpeg. Other arguments for this method are as follows:
-    1. shouldCrop: If the extra parts of the SignatureView get cropped out of the image, default if true.
-    2. keepAspectRatio: Maintain the AspectRatio as shown on the Screen, default is true.
+    1. shouldCrop: If the extra parts of the SignatureView get cropped out of the image, the default is true.
+    2. keepAspectRatio: Maintain the AspectRatio as shown on the screen, the default is true.
     3. size: Specifies the Size of the Image that will be sized accordingly.
     4. scale: Specifies the Scale of the Image that will be scaled accordingly.
     5. strokeColor: If you want to specify a different Stroke Color for your captured Image. (This will override the Color you have set in your SignatureView control).
