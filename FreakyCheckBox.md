@@ -13,6 +13,18 @@ _**Design**_: An enum which lets you choose whether you would like to have a `na
 
 _**Shape**_: An enum which lets you decide if you want a rectangular or a circular checkbox.
 
+_**AnimationType**_: An enum which lets you decide the type of Animation you would like on your Checkbox, options are as shown below: 
+
+       public enum AnimationType
+       {
+          Default,
+          Bounce,
+          Flip,
+          Rotate,
+          Slam
+       }
+
+
 _**CheckType**_: An enum which indicates the type of check you would like, default is a normal check. (Only works on unified checkboxes)
 
 _**OutlineColor**_: The outline color of your Checkbox. The default is `Black`.
@@ -27,7 +39,7 @@ _**CheckWidth**_: This defines the width of the check for your checkbox.
 
 _**HasCheckAnimation**_: Check animation annoys you? It's okay you can turn it off here! The default is set to `true`.
 
-_**SizeRequest**_: This defines the size of your checkbox and works like height and width request, in case if the space is available then it is allotted to the checkbox.
+_**SizeRequest**_: This defines the size of your checkbox and works like height and width request, in case the space is available then it is allotted to the checkbox.
 
 _**IsChecked**_: default is set to false, Changing this property changes the checked state of the checkbox.
 
