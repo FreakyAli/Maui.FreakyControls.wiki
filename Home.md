@@ -2,9 +2,9 @@
 
 Welcome to the Wiki of Freaky Controls for Maui.
 
-These are some Powerful controls usually based on existing Maui controls that have some extra functionalities.
+Maui.FreakyControls is a UiKit for Maui, The repository includes a variety of controls that you can use to create unique and visually stunning user interfaces for your Maui applications. Each control is highly customizable and comes with a set of parameters that allow you to adjust them to your specific needs.
 
-Since Maui is still not very stable and quite new most of our controls might be very useful to your development.
+The code for each control is well-documented and easy to understand, making it accessible for both experienced Maui developers and those just starting out. Additionally, the repository includes sample projects that demonstrate how to use each control in your own applications.
 
 Ok, Let's Go!!
 
