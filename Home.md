@@ -22,7 +22,7 @@ Add the following using statement and then Init the handlers in your MauiProgram
 
       using MAUI.FreakyControls.Extensions;
       
-And then in your MauiProgram which would be something like below :       
+### For version 4.3 and below :       
       
       namespace Something;
       
@@ -39,6 +39,29 @@ And then in your MauiProgram which would be something like below :
 		  builder.InitSkiaSharp(); // Use this if you want to use FreakySvgImageView 
 		  return builder.Build();
       }   
+
+### Post version 4.3:
+
+     namespace Samples;
+
+     public static class MauiProgram
+     {
+         public static MauiApp CreateMauiApp()
+        {
+             var builder = MauiApp.CreateBuilder();
+             builder
+                 .UseMauiApp<App>()
+                 .ConfigureFonts(fonts =>
+                 {
+                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
+                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+                 });
+	    //Initialization is now a one-liner and the old methods have been deprecated and will be removed in future updates.
+        //Takes one argument if you would like to init Skiasharp through FreakyControls or not (Used for RadioButton, Checkbox & SVGImageView)
+             builder.InitializeFreakyControls();
+             return builder.Build();
+         }
+      }
       
 Now you can use the controls in your app.
 
