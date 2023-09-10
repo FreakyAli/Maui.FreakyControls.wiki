@@ -70,5 +70,7 @@ jumpList.SelectedCharacterChanged += (sender, args) =>
     string selectedCharacter = args.SelectedCharacter;
     // Handle selected character change here
 };
+```
 
-Make sure you checkout samples for more details!
+
+Make sure you check out samples for more details!
