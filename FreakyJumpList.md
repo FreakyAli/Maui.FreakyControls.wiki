@@ -1,5 +1,3 @@
-# FreakyJumpList
-
 ## Overview
 
 The `FreakyJumpList` is a versatile custom control designed to create interactive jump lists with selectable characters. It enhances user experience by providing a dynamic way to navigate through a list of characters efficiently.
