@@ -1,8 +1,107 @@
- A Freaky ImageView that uses SkiaSharp to display SVG images in your app.
- 
- Build action of all SVG images that you want to use needs to be set to `EmbeddedResource`.
- 
-  
+# FreakySvgImageView
+
+The `FreakySvgImageView` class is a versatile SVG image view control designed for use in .NET MAUI applications. It allows you to display Scalable Vector Graphics (SVG) images with various customization options.
+
+## Properties
+
+### `ImageColor`
+
+- **Type:** `Color`
+- **Default Value:** `Colors.Transparent`
+- **Description:** Gets or sets the color applied to the SVG image. The SVG image is tinted with this color.
+
+### `SvgAssembly`
+
+- **Type:** `Assembly`
+- **Default Value:** `null`
+- **Description:** Gets or sets the assembly containing the SVG image resource when using `ResourceId`. 
+
+### `Command`
+
+- **Type:** `ICommand`
+- **Description:** Gets or sets the command to be executed when the image is tapped.
+
+### `CommandParameter`
+
+- **Type:** `object`
+- **Description:** Gets or sets the parameter to be passed to the command when the image is tapped.
+
+### `SvgMode`
+
+- **Type:** `Aspect`
+- **Default Value:** `Aspect.AspectFit`
+- **Description:** Gets or sets the scaling mode of the SVG image within the view. It supports values like `Aspect.Fill`, `Aspect.AspectFit`, and `Aspect.AspectFill`.
+
+### `ResourceId`
+
+- **Type:** `string`
+- **Default Value:** `null`
+- **Description:** Gets or sets the resource ID of the SVG image when loaded from the application's resources.
+
+### `Base64String`
+
+- **Type:** `string`
+- **Default Value:** `null`
+- **Description:** Gets or sets the Base64-encoded SVG image data to be displayed.
+
+### `Uri`
+
+- **Type:** `Uri`
+- **Default Value:** `null`
+- **Description:** Gets or sets the URI of the SVG image to be displayed. It supports remote image loading.
+
+## Events
+
+### `Tapped`
+
+- **Description:** Occurs when the image is tapped or clicked. Handle this event to perform actions when the image is interacted with.
+
+## Methods
+
+### `Dispose()`
+
+- **Description:** Releases any resources used by the `FreakySvgImageView`. Call this method when you are done using the control.
+
+## Constructors
+
+### `FreakySvgImageView()`
+
+- **Description:** Initializes a new instance of the `FreakySvgImageView` class. Sets up gesture recognition for tap events and initializes the underlying SVG object.
+
+## Remarks
+
+- The `FreakySvgImageView` allows you to display SVG images with customizable color, scaling, and interaction capabilities.
+
+- You can load SVG images from different sources, including resources, Base64-encoded strings, and remote URIs.
+
+- Use the `ImageColor` property to apply a color filter to the SVG image, tinting it with the specified color.
+
+- The `Command` property allows you to define a command that is executed when the image is tapped. You can also provide a `CommandParameter` for additional context.
+
+- The `SvgMode` property controls how the SVG image is scaled and fitted within the view, supporting various scaling modes.
+
+- The `Tapped` event enables you to handle interactions with the image, such as tapping or clicking.
+
+- Ensure to call the `Dispose` method when you are done using the `FreakySvgImageView` to release any allocated resources.
+
+## Examples 
+
+```csharp
+
+// Create a FreakySvgImageView instance
+var svgImageView = new FreakySvgImageView
+{
+    ResourceId = "YourAppNamespace.Images.myimage.svg",
+    ImageColor = Color.Blue,
+    SvgMode = Aspect.AspectFill,
+    Command = new Command(() => HandleImageTap()),
+    CommandParameter = "ImageTapped"
+};
+
+````
+
+````xaml
+
        <freakyControls:FreakySvgImageView
 		Base64String="{Binding Base64Data}"
 		Command="{Binding OnTapCommand}"
@@ -12,24 +111,10 @@
 		SvgAssembly="{x:Static samples:Constants.SvgAssembly}"
 		SvgMode="AspectFit"
 		ResourceId="{x:Static samples:Constants.DotnetBot}"/>
-		
- 
-  ***SvgAssembly*** : Assembly of the Svg image that you want to display in this view. (An Example shown below)
-  
-  ***ResourceId*** : The String path to your Embedded SVG file that you want to display on your View.
-  
-  ***Base64String*** : Your SVG is not a file on your project but a Base64 string i got you homie ;) (Assembly is not needed here)
-  
-  ***ImageColor***: Using our Control to show icons on your app but your svg image has a different color then you would want, No problemo just use this property to change the display color of the icon, NOTE: This will change the Color of the whole SVG image and not specific parts of it, Only useful in case you wan t to change color of icons based on conditions but dont want multiple icons in your app.
-  
-  ***SvgMode***: Different modes in which you can display your SVG image wherein it uses Maui's Aspect enum with the same options that you find in `AspectMode` for a regular Maui Image control. 
-  
-  ***Command/CommandParameter***: Your usual combo of MVVM love.
-  
-  ***Tapped***: A tap event in case MVVM is too boring for you :D
+````
   
   
-  Example of a constant class that provides Assembly and ResourceId to the ImageView:
+Example of a constant class that provides Assembly and ResourceId to the ImageView:
   
        public static class Constants
 	{
