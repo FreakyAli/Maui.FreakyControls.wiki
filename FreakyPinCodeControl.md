@@ -16,12 +16,6 @@ The `FreakyPinCodeControl` is a customizable and highly flexible pin code entry 
 - **Default Value:** `CodeView.DefaultCodeLength`
 - **Description:** Gets or sets the length of the PIN code. This property determines the number of input fields or items displayed.
 
-### `CodeInputType`
-
-- **Type:** `KeyboardType`
-- **Default Value:** `KeyboardType.Numeric`
-- **Description:** Gets or sets the keyboard input type for the PIN code. It controls the type of keyboard displayed when entering the code.
-
 ### `CodeEntryCompletedCommand`
 
 - **Type:** `ICommand`
