@@ -1,10 +1,9 @@
-FreakySwitch is specifically an upgrade for Android to support the Material 3 switch design,
-
+FreakySwitch is specifically an upgrade for Android to support the Material 3 switch design
 All you need to do for this to work is as follows: 
 
 Make sure your Android theme inherits from a Material3 theme instead of the default Maui theme, you can do this by just using the Theme that you like or you can use our default theme that I have created so you don't have to do major rework for finding and fixing your theme, all you need to do is use our default theme
 
-
+        // Needs version 0.4.8-pre or above for you to find this theme, you can still use this control before 4.8 but you will not be able to find the theme    
         [Activity(Theme = "@style/FreakyControls.MainTheme", MainLauncher = true, ConfigurationChanges = ConfigChanges.ScreenSize | 
         ConfigChanges.Orientation | ConfigChanges.UiMode | ConfigChanges.ScreenLayout | ConfigChanges.SmallestScreenSize | 
         ConfigChanges.Density)]
