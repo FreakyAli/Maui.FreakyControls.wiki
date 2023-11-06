@@ -5,6 +5,7 @@ Make sure your Android theme inherits from a Material3 theme instead of the defa
 
         // Needs version 0.4.8-pre or above for you to find this theme, you can still use this control before 4.8 
         // but you will not be able to find this default theme and you might have to create it from scratch.
+        //Post version 0.4.8-pre you can also find the dark version of the theme with "@style/FreakyControls.MainTheme.Dark"
         [Activity(Theme = "@style/FreakyControls.MainTheme", MainLauncher = true, ConfigurationChanges = ConfigChanges.ScreenSize | 
         ConfigChanges.Orientation | ConfigChanges.UiMode | ConfigChanges.ScreenLayout | ConfigChanges.SmallestScreenSize | 
         ConfigChanges.Density)]
