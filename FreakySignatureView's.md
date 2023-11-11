@@ -67,17 +67,17 @@ All the properties and methods of FreakySignatureCanvasView are also present her
 
 - _**CaptionFontSize:**_ Of type `double`, Gets or sets the font size of the caption.
 
-- _**CaptionTextColor:**_ Of type `Color`, Gets or sets the color of the caption text.
+- _**CaptionTextColor:**_ Of type `Color`, Gets or sets the colour of the caption text.
 
 - _**CaptionFontFamily:**_ Of type `string`, Gets or sets the font family for the caption text.
 
-- **_SignatureUnderlineColor:_** Of type `Color`, Gets or sets the color of the signature line.
+- **_SignatureUnderlineColor:_** Of type `Color`, Gets or sets the colour of the signature line.
 
 - **SignatureUnderlineWidth:** Of type `double`, Gets or sets the width of the signature line.
 
 - **ClearImageColor:** Of type `Color`, Gets or sets the `Color` of the image that clears the pad when clicked.
 
-- **ClearImageAssembly:** Of type `Assembly`, specifies the `Assembly` for your ResourceId.
+- **ClearImageAssembly:** Of type `Assembly`, specify the `Assembly` for your ResourceId.
 
 - **ClearResourceId:** Of type `string`, specifies the source of the SVG image. A default clear button exists if you keep this field empty.
 
@@ -88,6 +88,11 @@ All the properties and methods of FreakySignatureCanvasView are also present her
 - _**BackgroundImageAspect:**_ Of type `Aspect`, Gets or sets the aspect for the background image.
 
 - _**BackgroundImageOpacity:**_ Of type `double`, Gets or sets the transparency of the background image.
+
+- _**ClearHeightRequest:**_ Of type `double`, Gets or sets the height of the clear button.
+
+- _**ClearWidthRequest:**_ Of type `double`, Gets or sets the width of the clear button.
+
 
 
 
