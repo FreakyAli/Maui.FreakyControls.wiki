@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/45936224/xamarin-forms-slide-button
