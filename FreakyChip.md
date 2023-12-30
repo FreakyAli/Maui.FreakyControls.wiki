@@ -131,34 +131,12 @@
 ### FreakyChip
 - Description: Initializes a new instance of the `FreakyChip` class.
 
-## Event Handlers
-
-### CheckBox_Tapped
-- Parameters:
-  - `sender`: `object`
-  - `e`: `EventArgs`
-- Description: Handles the tap gesture on the chip, toggling the `IsSelected` property if the chip is enabled.
-
-## Overrides
-
-### OnPropertyChanged
-- Parameters:
-  - `propertyName`: `string`
-- Description: Overrides the base class method to handle property changes, updating visual states based on the selected state and colors.
-
 ### OnSelectedChanged
 - Parameters:
   - `bindable`: `BindableObject`
   - `oldValue`: `object`
   - `newValue`: `object`
 - Description: Handles the change in the `IsSelected` property, updating visual states, and executing associated commands.
-
-### OnSizeRequestChanged
-- Parameters:
-  - `bindable`: `BindableObject`
-  - `oldValue`: `object`
-  - `newValue`: `object`
-- Description: Handles the change in the `SizeRequest` property, updating the size of the chip's icons.
 
 ### ChangeVisualState
 - Description: Overrides the base class method to change the visual state of the chip based on the selected state.
