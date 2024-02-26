@@ -10,9 +10,13 @@ FreakySwitch was rewritten in Skiasharp to avoid unexpected errors native platfo
 - Type: `Color`
 - Description: Gets or sets the color of the switch outline.
 
-### ThumbColor
+### ThumbOffColor
 - Type: `Color`
-- Description: Gets or sets the color of the switch thumb.
+- Description: Gets or sets the on color of the switch thumb.
+
+### ThumbOnColor
+- Type: `Color`
+- Description: Gets or sets the off color of the switch thumb.
 
 ### OnColor
 - Type: `Color`
