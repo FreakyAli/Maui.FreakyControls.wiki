@@ -1,6 +1,6 @@
 # BREAKING CHANGE!!
 
-FreakySwitch was rewritten in Skiasharp to avoid unexpected errors native platform errors, Note all the previous API's related to FreakySwitch i.e. the Material3 themes and stuff will be removed in the next Major release, please get rid of them ASAP.
+FreakySwitch was rewritten in Skiasharp to avoid unexpected/native platform errors, Note all the previous APIs related to FreakySwitch i.e. the Material3 themes and stuff will be removed in the next Major release, please get rid of them ASAP.
 
 `FreakySwitch` is a custom control that provides a visually appealing switch with customizable colours and behaviours.
 
