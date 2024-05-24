@@ -1,150 +1,201 @@
 # FreakyPinCodeControl
 
-The `FreakyPinCodeControl` is a customizable and highly flexible pin code entry control for .NET MAUI applications. It allows users to input PIN codes with various customization options and provides event handling for code completion.
+## Public Properties
 
-## Properties
+### CodeValue
 
-### `CodeValue`
-
+- **Description:** Gets or sets the current code entered in the control.
 - **Type:** `string`
 - **Default Value:** `string.Empty`
-- **Description:** Gets or sets the PIN code value entered by the user. This property supports two-way data binding.
+- **Binding Mode:** `TwoWay`
 
-### `CodeLength`
+### CodeLength
 
+- **Description:** Gets or sets the length of the code to be entered.
 - **Type:** `int`
 - **Default Value:** `CodeView.DefaultCodeLength`
-- **Description:** Gets or sets the length of the PIN code. This property determines the number of input fields or items displayed.
+- **Binding Mode:** `OneWay`
 
-### `CodeEntryCompletedCommand`
+### CodeEntryCompletedCommand
 
+- **Description:** Gets or sets the command to be executed when code entry is completed.
 - **Type:** `ICommand`
-- **Description:** Gets or sets the command that is executed when the PIN code entry is completed.
+- **Default Value:** `null`
+- **Binding Mode:** `OneWay`
 
-### `IsPassword`
+### IsPassword
 
+- **Description:** Gets or sets a value indicating whether the code entry should be masked.
 - **Type:** `bool`
 - **Default Value:** `true`
-- **Description:** Gets or sets whether the PIN code is treated as a password input (hidden characters).
+- **Binding Mode:** `OneWay`
 
-### `Color`
+### Color
 
+- **Description:** Gets or sets the color of the code entry text.
 - **Type:** `Color`
 - **Default Value:** `Colors.Black`
-- **Description:** Gets or sets the color used for the PIN code entry items.
+- **Binding Mode:** `OneWay`
 
-### `ItemSpacing`
+### ItemSpacing
 
+- **Description:** Gets or sets the spacing between code entry items.
 - **Type:** `double`
 - **Default Value:** `CodeView.DefaultItemSpacing`
-- **Description:** Gets or sets the spacing between the PIN code entry items.
+- **Binding Mode:** `OneWay`
 
-### `ItemSize`
+### ItemSize
 
+- **Description:** Gets or sets the size of each code entry item.
 - **Type:** `double`
 - **Default Value:** `CodeView.DefaultItemSize`
-- **Description:** Gets or sets the size of each PIN code entry item.
+- **Binding Mode:** `OneWay`
 
-### `ItemShape`
+### ItemShape
 
+- **Description:** Gets or sets the shape of the code entry items.
 - **Type:** `ItemShape`
 - **Default Value:** `ItemShape.Circle`
-- **Description:** Gets or sets the shape of the PIN code entry items, such as circular or square.
+- **Binding Mode:** `OneWay`
 
-### `ItemFocusColor`
+### ItemFocusColor
 
+- **Description:** Gets or sets the color of the focused code entry item.
 - **Type:** `Color`
 - **Default Value:** `Colors.Black`
-- **Description:** Gets or sets the color of the PIN code entry items when they are in focus.
+- **Binding Mode:** `OneWay`
 
-### `ItemFocusAnimation`
+### ItemFocusAnimation
 
+- **Description:** Gets or sets the animation for the focused code entry item.
 - **Type:** `FocusAnimation`
 - **Default Value:** `default(FocusAnimation)`
-- **Description:** Gets or sets the animation style for the PIN code entry items when they receive focus.
+- **Binding Mode:** `OneWay`
 
-### `ItemBorderColor`
+### ItemBorderColor
 
+- **Description:** Gets or sets the border color of the code entry items.
 - **Type:** `Color`
 - **Default Value:** `Colors.Black`
-- **Description:** Gets or sets the border color of the PIN code entry items.
+- **Binding Mode:** `OneWay`
 
-### `ItemBackgroundColor`
+### ItemBackgroundColor
 
+- **Description:** Gets or sets the background color of the code entry items.
 - **Type:** `Color`
 - **Default Value:** `default(Color)`
-- **Description:** Gets or sets the background color of the PIN code entry items.
+- **Binding Mode:** `OneWay`
 
-### `ItemBorderWidth`
+### ItemBorderWidth
 
+- **Description:** Gets or sets the border width of the code entry items.
 - **Type:** `double`
 - **Default Value:** `5.0`
-- **Description:** Gets or sets the border width of the PIN code entry items.
+- **Binding Mode:** `OneWay`
 
-### `FontSize`
+### FontSize
 
+- **Description:** Gets or sets the font size of the code entry text.
 - **Type:** `double`
 - **Default Value:** `FreakyCodeView.FontSizeProperty.DefaultValue`
-- **Description:** Gets or sets the font size for the PIN code entry items.
+- **Binding Mode:** `OneWay`
 
-### `FontFamily`
+### FontFamily
 
+- **Description:** Gets or sets the font family of the code entry text.
 - **Type:** `string`
-- **Description:** Gets or sets the font family for the PIN code entry items.
 
-### `BackspaceButtonSource`
+### BackspaceButtonSource
 
+- **Description:** Gets or sets the source of the backspace button image.
 - **Type:** `ImageSource`
-- **Default Value:** `default(ImageSource)`
-- **Description:** Gets or sets the image source for the backspace button used to delete a character in the PIN code.
 
-### `KeyboardBackgroundColor`
+### KeyboardBackgroundColor
 
+- **Description:** Gets or sets the background color of the numeric keypad.
 - **Type:** `Color`
 - **Default Value:** `Colors.White`
-- **Description:** Gets or sets the background color of the virtual keyboard used for input.
 
-### `CancelBackgroundColor`
+### CancelBackgroundColor
 
+- **Description:** Gets or sets the background color of the cancel button.
 - **Type:** `Color`
 - **Default Value:** `Colors.White`
-- **Description:** Gets or sets the background color of the cancel button (if applicable).
 
-### `BackspaceBackgroundColor`
+### BackspaceBackgroundColor
 
-- **Type:** `Color`
-- **Default Value:** `Colors.White`
 - **Description:** Gets or sets the background color of the backspace button.
+- **Type:** `Color`
+- **Default Value:** `Colors.White`
 
-### `KeyboardTextColor`
+### KeyboardTextColor
 
+- **Description:** Gets or sets the text color of the numeric keypad buttons.
 - **Type:** `Color`
 - **Default Value:** `Colors.Black`
-- **Description:** Gets or sets the text color of the virtual keyboard buttons.
 
-### `KeyboardButtonSizeRequest`
+### KeyboardButtonSizeRequest (Deprecated)
 
+- **Description:** Gets or sets the size request of the numeric keypad buttons. (Deprecated; use `KeyboardButtonHeightRequest` and `KeyboardButtonWidthRequest` instead)
 - **Type:** `double`
 - **Default Value:** `100.0`
-- **Description:** Gets or sets the size of the virtual keyboard buttons.
 
-### `KeyboardButtonCornerRadius`
+### KeyboardButtonHeightRequest
 
+- **Description:** Gets or sets the height request of the numeric keypad buttons.
+- **Type:** `double`
+
+### KeyboardButtonWidthRequest
+
+- **Description:** Gets or sets the width request of the numeric keypad buttons.
+- **Type:** `double`
+
+### KeyboardButtonCornerRadius
+
+- **Description:** Gets or sets the corner radius of the numeric keypad buttons.
 - **Type:** `int`
 - **Default Value:** `10`
-- **Description:** Gets or sets the corner radius of the virtual keyboard buttons.
 
-### `CancelButtonPadding`
+### CancelButtonPadding
 
+- **Description:** Gets or sets the padding of the cancel button.
 - **Type:** `Thickness`
 - **Default Value:** `new Thickness(20)`
-- **Description:** Gets or sets the padding for the cancel button (if applicable).
 
-## Events
+### CancelButtonText
 
-### `CodeEntryCompleted`
+- **Description:** Gets or sets the text of the cancel button.
+- **Type:** `string`
+- **Default Value:** `"Cancel"`
 
-- **Description:** Occurs when the PIN code entry is completed. The event handler can be used to perform actions when the user has finished entering the PIN code.
+### KeyboardSpacing
+
+- **Description:** Gets or sets the spacing between numeric keypad buttons.
+- **Type:** `double`
+- **Default Value:** `10.0`
+
+## Public Events
+
+### CodeEntryCompleted
+
+- **Description:** Event raised when code entry is completed.
+- **Type:** `EventHandler<FreakyCodeCompletedEventArgs>`
+
+### KeyboardClicked
+
+- **Description:** Event raised when a numeric keypad button is clicked.
+- **Type:** `EventHandler<FreakySelectedPinEventArgs>`
+
+### CancelClicked
+
+- **Description:** Event raised when the cancel button is clicked.
+- **Type:** `EventHandler<EventArgs>`
+
+### BackSpaceClicked
+
+- **Description:** Event raised when the backspace button is clicked.
+- **Type:** `EventHandler<EventArgs>`
+
 
 ## Remarks
 
