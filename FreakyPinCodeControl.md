@@ -69,7 +69,7 @@
 
 - **Description:** Gets or sets the animation for the focused code entry item.
 - **Type:** `FocusAnimation`
-- **Default Value:** `default(FocusAnimation)`
+- **Default Value:** `FocusAnimation.Bounce`
 - **Binding Mode:** `OneWay`
 
 ### ItemBorderColor
@@ -97,7 +97,7 @@
 
 - **Description:** Gets or sets the font size of the code entry text.
 - **Type:** `double`
-- **Default Value:** `FreakyCodeView.FontSizeProperty.DefaultValue`
+- **Default Value:** `25.0`
 - **Binding Mode:** `OneWay`
 
 ### FontFamily
