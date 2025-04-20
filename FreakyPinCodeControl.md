@@ -13,7 +13,7 @@
 
 - **Description:** Gets or sets the length of the code to be entered.
 - **Type:** `int`
-- **Default Value:** `CodeView.DefaultCodeLength`
+- **Default Value:** `4`
 - **Binding Mode:** `OneWay`
 
 ### CodeEntryCompletedCommand
@@ -41,14 +41,14 @@
 
 - **Description:** Gets or sets the spacing between code entry items.
 - **Type:** `double`
-- **Default Value:** `CodeView.DefaultItemSpacing`
+- **Default Value:** `5.0`
 - **Binding Mode:** `OneWay`
 
 ### ItemSize
 
 - **Description:** Gets or sets the size of each code entry item.
 - **Type:** `double`
-- **Default Value:** `CodeView.DefaultItemSize`
+- **Default Value:** `50.0`
 - **Binding Mode:** `OneWay`
 
 ### ItemShape
