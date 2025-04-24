@@ -1,10 +1,8 @@
 ## Introduction
 
-Welcome to the Wiki of Freaky Controls for Maui.
+Maui.FreakyControls is a UIKit for Maui, The repository includes a variety of controls that you can use to create unique and visually stunning user interfaces for your Maui applications. Each control is highly customizable and has parameters that allow you to adjust it to your needs.
 
-Maui.FreakyControls is a UiKit for Maui, The repository includes a variety of controls that you can use to create unique and visually stunning user interfaces for your Maui applications. Each control is highly customizable and comes with a set of parameters that allow you to adjust them to your specific needs.
-
-The code for each control is well-documented and easy to understand, making it accessible for both experienced Maui developers and those just starting out. Additionally, the repository includes sample projects that demonstrate how to use each control in your applications.
+The code for each control is well-documented and easy to understand, making it accessible for both experienced Maui developers and those just starting. Additionally, the repository includes sample projects that demonstrate how to use each control in your applications.
 
 Ok, Let's Go!!
 
@@ -12,11 +10,11 @@ Ok, Let's Go!!
 
 Add the [NuGet](https://www.nuget.org/packages/FreakyControls) package or 
 
-Run the following command to add NuGet to your .Net MAUI app:
+Run the following command to add NuGet to your .NET MAUI app:
 
       Install-Package FreakyControls -Version xx.xx.xx
 
-Add the following using statement and then Init the handlers in your MauiProgram: 
+Add the following using statement and then initialise the handlers in your MauiProgram: 
 
      using MAUI.FreakyControls.Extensions;
      namespace Samples;
@@ -42,4 +40,4 @@ Add the following using statement and then Init the handlers in your MauiProgram
 Now you can use the controls in your app.
 
 
-### NOTE: For now all the pickers only have the Image Viewport API and hence the Entry documentation covers that and for now they don't have their separate documentation.
+### NOTE: For now, all the pickers only have the Image Viewport API, and hence the Entry documentation covers that and for now, they don't have their separate documentation.
